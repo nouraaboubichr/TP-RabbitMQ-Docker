@@ -92,8 +92,13 @@ Il crée les objets, publie et récupère un message via l'API Management. Le mo
 6. Ready > 0.
 7. Get messages avec le payload.
 
-## 10. Arrêt
-```powershell
-docker compose down
-```
-Ne pas ajouter -v si les données doivent être conservées.
+<img width="497" height="300" alt="image" src="https://github.com/user-attachments/assets/7a32a0a9-df10-414b-9950-0a91a7b669e1" />
+<img width="634" height="391" alt="image" src="https://github.com/user-attachments/assets/9c03dc93-fe1f-411b-8e1d-8177a1754a41" />
+<img width="647" height="367" alt="image" src="https://github.com/user-attachments/assets/c5ab905b-987a-40a5-add8-e58b5d87366a" />
+<img width="642" height="390" alt="image" src="https://github.com/user-attachments/assets/328eb797-84b8-44a2-960a-7c933a9f7f71" />
+<img width="634" height="384" alt="image" src="https://github.com/user-attachments/assets/d58bf942-a9f0-4673-b08c-05b8221deeeb" />
+
+
+
+
+
