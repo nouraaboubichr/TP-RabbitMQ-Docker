@@ -1,0 +1,11 @@
+{
+  "exchanges": [
+    {"name": "2iteExchange", "vhost": "/", "type": "direct", "durable": true, "auto_delete": false, "internal": false, "arguments": {}}
+  ],
+  "queues": [
+    {"name": "2iteQueue", "vhost": "/", "durable": true, "auto_delete": false, "arguments": {"x-queue-type": "classic"}}
+  ],
+  "bindings": [
+    {"source": "2iteExchange", "vhost": "/", "destination": "2iteQueue", "destination_type": "queue", "routing_key": "", "arguments": {}}
+  ]
+}
